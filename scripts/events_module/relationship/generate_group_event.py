@@ -16,7 +16,7 @@ from scripts.events_module.parameter_dicts import (
     InvolvedCatDict,
 )
 from scripts.events_module.text_adjust import process_text, adjust_list_text
-from scripts.events_module.text_pool_event import TextPoolEvent
+from scripts.events_module.text_pool_event.text_pool_event import TextPoolEvent
 from scripts.game_structure import game
 from scripts.game_structure.localization import load_lang_resource
 
@@ -331,7 +331,7 @@ def _get_multi_cats(
         # no matter what, cat is no longer allowed in the possible_cats list
         possible_cats.remove(cat)
 
-        # bad cat :( remove from possibilities and try and new one
+        # bad cat :( remove from possibilities and try a new one
         if failed:
             _temp_involved_cats["multi_cat"].remove(cat)
         else:
