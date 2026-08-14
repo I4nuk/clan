@@ -1,0 +1,130 @@
+{
+    "pl": {
+        "WHITE": {
+            "one": "jasny",
+            "many": "jasny"
+        },
+        "FULLWHITE": "biały",
+        "PALEGREY": {
+            "one": "szary",
+            "many": "jasnoszary"
+        },
+        "SILVER": {
+            "one": "srebrny",
+            "many": "srebrny"
+        },
+        "GREY": {
+            "one": "szary",
+            "many": "szary"
+        },
+        "DARKGREY": {
+            "one": "szary",
+            "many": "ciemnoszary"
+        },
+        "GHOST": {
+            "one": "czarny",
+            "many": "czarny"
+        },
+        "BLACK": {
+            "one": "czarny",
+            "many": "czarny"
+        },
+        "CREAM": {
+            "one": "kremowy",
+            "many": "kremowy"
+        },
+        "PALEGINGER": {
+            "one": "rudy",
+            "many": "jasnorudy"
+        },
+        "GOLDEN": {
+            "one": "złoty",
+            "many": "złoty"
+        },
+        "GINGER": {
+            "one": "rudy",
+            "many": "rudy"
+        },
+        "DARKGINGER": {
+            "one": "rudy",
+            "many": "ciemnorudy"
+        },
+        "SIENNA": {
+            "one": "rudy",
+            "many": "ciemnorudy"
+        },
+        "LIGHTBROWN": {
+            "one": "beżowy",
+            "many": "beżowy"
+        },
+        "LILAC": {
+            "one": "brązowy",
+            "many": "szarobrązowy"
+        },
+        "BROWN": {
+            "one": "brązowy",
+            "many": "brązowy"
+        },
+        "GOLDEN-BROWN": {
+            "one": "brązowy",
+            "many": "ciepło brązowy"
+        },
+        "DARKBROWN": {
+            "one": "brązowy",
+            "many": "ciemnobrązowy"
+        },
+        "CHOCOLATE": {
+            "one": "brązowy",
+            "many": "ciemnobrązowy"
+        },
+        "SingleColour": "jednokolorowe",
+        "SingleColour_long": "%{color} kot",
+        "TwoColour": "dwukolorowe",
+        "TwoColour_long": "%{color} kot",
+        "Tabby": "pręgowane",
+        "Tabby_long": "pręgowany %{color} kot",
+        "Speckled": "nakrapiane",
+        "Speckled_long": "nakrapiany %{color} kot",
+        "Bengal": "cętkowane",
+        "Bengal_long": "cętkowany %{color} kot",
+        "Marbled": "klasyczne",
+        "Marbled_long": "pręgowany %{color} kot",
+        "Ticked": "ticked",
+        "Ticked_long": "%{color} kot ticked",
+        "Smoke": "smoke",
+        "Smoke_long": "%{color} kot smoke",
+        "Mackerel": "makrelowe",
+        "Mackerel_long": "pręgowany %{color} kot",
+        "Classic": "klasyczne",
+        "Classic_long": "pręgowany %{color} kot",
+        "Agouti": "aguti",
+        "Agouti_long": "%{color} kot aguti",
+        "Singlestripe": "z jedną pręgą",
+        "Singlestripe_long": "%{color} kot z grzbietową pręgą",
+        "Rosette": "z rozetkami",
+        "Rosette_long": "%{color} kot z rozetkami",
+        "Sokoke": "sokoke",
+        "Sokoke_long": "pręgowany %{color} kot",
+        "Masked": "maskowane",
+        "Masked_long": "pręgowany %{color} kot",
+        "Calico": "kaliko",
+        "Calico_tabby": "pręgowany kot kaliko",
+        "Tortie": "pstrokate",
+        "Tortie_tabby": "pręgowany pstrokaty kot",
+        "mottled": "pstrokate",
+        "mottled_long": "pstrokaty %{color} kot",
+        "point": "%{color} colorpoint",
+        "NOTAIL": "bez ogona",
+        "HALFTAIL": "z połową ogona",
+        "NOPAW": "z trzema nogami",
+        "NOLEFTEAR": "bez lewego ucha",
+        "NORIGHTEAR": "bez prawego ucha",
+        "NOEAR": "bez uszu",
+        "vitiligo": "bielactwo",
+        "long_furred": "długowłosy",
+        "scarred": "pokryty bliznami",
+        "fur_short": "krótkie",
+        "fur_medium": "średnie",
+        "fur_long": "długie"
+    }
+}

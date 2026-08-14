@@ -1,0 +1,28 @@
+{
+    "pl": {
+        "help_tooltip": "Medycy c_n będą szukać ziół każdego księżyca i na patrolach. Możesz zobaczyć co było zebrane w Logu poniżej! Medycy będą dawać zioła chorym i rannym kotom, przez co wyzdrowieją szybciej. Najedż na obrazek legowiska, by zobaczyć jakie zioła posiada Twój Klan!",
+        "hurt_sick_title": "Chore i Ranne Koty",
+        "hurt_sick_label": " Koty",
+        "log_title": "Log Medyka",
+        "log_label": " Log",
+        "in_den": "w legowisku",
+        "out_den": "poza legowiskiem",
+        "minor": "nieznaczne",
+        "meds_cover": {
+            "one": "m_c może opiekować się Klanem do %{clansize} członków, licząc siebie.",
+            "many": "Medycy c_n mogą opiekować się Klanem do %{clansize} członków, licząc siebie."
+        },
+        "expiration": "Niektóre zapasy %{herbs} były już za stare do użytku.",
+        "better_storage": "Medyk doskonale sprawdził się w przechowywaniu ziół, %{herbs} zepsują się wolniej.",
+        "gather_success": "Te zioła były zebrane przez %{name} tego księżyca: %{herbs}.",
+        "gather_fail": "Żadne zioła nie były zebrane przez %{name}.",
+        "herb_used": "m_c dosta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} %{herb} dla: %{condition}. %{effect}",
+        "mortality_down": "Ma mniejszą szanse śmierci.",
+        "duration_down": "Wyzdrowieje szybciej.",
+        "risks_down": "Zmniejszono ryzyko powikłań lub postępu {PRONOUN\/m_c\/genitive} choroby.",
+        "focus": "Ze skupieniem Klanu, udało się zebrać zioła: %{herbs}.",
+        "blood_loss": "Użyto ziół by zatrzymać krwotok u %{name}.",
+        "loss_event": "Stracono %{herbs} tego księżyca.",
+        "gain_event": "Zyskano %{herbs} tego księżyca."
+    }
+}

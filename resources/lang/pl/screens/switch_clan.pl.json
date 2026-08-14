@@ -1,0 +1,8 @@
+{
+    "pl": {
+        "current_clan": {
+            "zero": "Brak obecnie wczytanego Klanu.",
+            "one": "Obecnie wczytany Klan to Klan %{clan}."
+        }
+    }
+}

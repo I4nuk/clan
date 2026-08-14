@@ -1,0 +1,15 @@
+{
+    "pl": {
+        "current_mate": "obecny partner",
+        "prev_mate": "poprzedni partner",
+        "parent_of_inter": "rodzic %{name}",
+        "second_parent": "drugi rodzic: %{name}",
+        "blood_parent": {
+            "one": "rodzic : %{name}",
+            "many": "rodzice: %{name}"
+        },
+        "mate_of_inter": "partner %{name}",
+        "littermates": "rodzeństwo jednego miotu",
+        "child_of_inter": "dziecko %{name}"
+    }
+}

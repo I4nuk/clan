@@ -1,0 +1,113 @@
+{
+    "pl": {
+        "comment": "at some point, this file should become empty and unnecessary.",
+        "event_deaths": {
+            "one": "Tego księżyca, m_c wstąpi{VERB\/m_c\/ł\/ła\/ło\/li\/ły} w szeregi Klanu Gwiazdy. c_n przechodzi czas żałoby, dzieląc się opowieściami {PRONOUN\/m_c\/genitive} życia, podczas gdy {PRONOUN\/m_c\/genitive} najbliżsi niosą {PRONOUN\/m_c\/genitive} ciało do {PRONOUN\/m_c\/genitive} ostatecznego łoża.",
+            "many": "Tego księżyca, %{insert} wstąpili w szeregi Klanu Gwiazdy. c_n przechodzi czas żałoby, dzieląc się opowieściami ich życia, podczas gdy ich najbliżsi niosą ich ciała do ich ostatecznego łoża."
+        },
+        "event_shaken_grief": {
+            "one": "Tyle śmierci i żalu cięży nad c_n, a szczególnie nad %{insert}.",
+            "many": "Tyle śmierci i żalu cięży nad c_n, a szczególnie nad %{insert}."
+        },
+        "relations_improved": " (relacje z o_c_n poprawiły się.)",
+        "relations_neutral": " (relacje z o_c_n są niezmienone.)",
+        "relations_worsened": " (relacje z o_c_n pogorszyły się.)",
+        "lead_den_killed": "m_c zosta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} zabi{VERB\/m_c\/ty\/ta\/te\/ci\/te} przez c_n.",
+        "condition_retire_adolescent": "m_c postanowi{VERB\/m_c\/ł\/ła\/ło\/li\/ły}, że wola{VERB\/m_c\/ł\/ła\/ło\/li\/ły}by spędzać swój czas pomagając w obozie i zabawiając kocięta; Jest miło przyję{VERB\/m_c\/ty\/ta\/te\/ci\/te} do legowiska starszyzny.",
+        "condition_retire_adolescent_ceremony": " Otrzymuje imię %{newname} w honorze {PRONOUN\/m_c\/genitive} usług dla c_n.",
+        "condition_retire_no_leader": "m_c zdecydowa{VERB\/m_c\/ł\/ła\/ło\/li\/ły} odstąpić z aktywnej służby w Klanie.",
+        "condition_retire_normal": "Widząc jak m_c dobywa trudów z księżycami, lead_name podchodzi do {PRONOUN\/m_c\/locative} z obietnicą. Nikt nie myślałby o {PRONOUN\/m_c\/locative} źle, gdyby dołączy{VERB\/m_c\/ł\/ła\/ło\/li\/ły} do starszyzny wcześnie. Nadal by{VERB\/m_c\/ł\/ła\/ło\/li\/ły}by wartościowym członkiem Klanu. m_c zgadza się; później tego dnia odbywa się {PRONOUN\/m_c\/genitive} ceremonia.",
+        "ceremony_leader_bloodthirsty": "%{oldname} sta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} się nowym liderem c_n. Patrzy na swoich pobratymców z wysuniętymi pazurami, obiecując nowy wiek dla Klanów.",
+        "ceremony_leader_1": "%{oldname} sta{VERB\/lead_name\/ł\/ła\/ło\/li\/ły} się nowym liderem c_n. Natychmiast podróżuje do Księżycowego Kamienia by otrzymać dziewięć żywotów i jest mianowan{VERB\/lead_name\/y\/a\/e\/i\/e} {PRONOUN\/lead_name\/genitive} nowym imieniem: lead_name.",
+        "ceremony_leader_2": "%{oldname} sta{VERB\/lead_name\/ł\/ła\/ło\/li\/ły} się nowym liderem c_n. Przysięga bronić Klanu, nawet kosztem swoich dziewięciu żyć.",
+        "ceremony_leader_3": "%{oldname} otrzyma{VERB\/lead_name\/ł\/ła\/ło\/li\/ły} dziewięć żywotów i sta{VERB\/lead_name\/ł\/ła\/ło\/li\/ły} się nowym liderem c_n. Nie czuje się {PRONOUN\/lead_name\/nominative} gotow{ADJ\/lead_name\/y\/a\/e\/i\/e} na tą odpowiedzialność, ale postara się zrobić co najlepsze dla Klanu.",
+        "ceremony_closer": "Otwórz profil lead_name żeby zobaczyć całą ceremonię.",
+        "ceremony_deputy_bloodthirsty": "m_c zosta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} powołan{VERB\/m_c\/y\/a\/e\/i\/e} jako nowy zastępca. Patrząc na lidera, dziwny błysk pojawia się w {PRONOUN\/m_c\/genitive} oczach.",
+        "ceremony_deputy": "lead_name wybra{VERB\/lead_name\/ł\/ła\/ło\/li\/ły} m_c jako nowego zastępce. %{previous}",
+        "ceremony_deputy_prev0": "Wie, że dep_name popar{VERB\/dep_name\/ł\/ła\/ło\/li\/ły}by {PRONOUN\/lead_name\/genitive} wybór.",
+        "ceremony_deputy_prev1": "Ma nadzieje, że dep_name zgodzi{VERB\/dep_name\/ł\/ła\/ło\/li\/ły}by się z {PRONOUN\/lead_name\/genitive} wyborem.",
+        "ceremony_deputy_prev2": "Nie wie czy zyska{VERB\/lead_name\/ł\/ła\/ło\/li\/ły}by poparcie dep_name, ale życie musi toczyć się dalej.",
+        "ceremony_deputy_nolead_nodep": "Bez lidera lub zastępcy, Klan upada w bezkierunkowość. Koty c_n zwracają się do m_c z nadzieją na pszyszłość.",
+        "ceremony_deputy_nolead_retireddep": "Klan jest bez lidera, ale nowy zastępca musi być powołany. Wybór m_c dostaje aprobatę poprzedniego zastępcy.",
+        "ceremony_deputy_lead_retireddep0": "m_c zosta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} powołan{VERB\/m_c\/y\/a\/e\/i\/e} jako nowy zastępca. {PRONOUN\/m_c\/genitive\/CAP} imię brzmi przez obóz w zgodnym krzyku Klanu.",
+        "ceremony_deputy_lead_retireddep1": "m_c zosta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} powołan{VERB\/m_c\/y\/a\/e\/i\/e} jako nowy zastępca. Niektórzy Starsi Klanu kwestionują ten wybór.",
+        "ceremony_deputy_lead_retireddep2": "m_c zosta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} powołan{VERB\/m_c\/y\/a\/e\/i\/e} jako nowy zastępca. Wznosi swoją głowe wysoko i obiecuje dać z siebie wszystko dla swoich pobratymców.",
+        "ceremony_deputy_lead_retireddep3": "lead_name myśl{VERB\/lead_name\/ało\/ał\/ała\/ło\/eli\/ały} cały dzień komu ufa{VERB\/lead_name\/ł\/ła\/ło\/li\/ły}by wystarczająco by stał u {PRONOUN\/lead_name\/genitive} boku. W południe, ogłasza m_c jako nowego zastępcę.",
+        "ceremony_deputy_lead_retireddep4": "m_c zosta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} powołan{VERB\/m_c\/y\/a\/e\/i\/e} jako nowy zastępca. Modli się do Klanu Gwiazdy, żeby nie okazało się to błędem dla Klanu.",
+        "ceremony_deputy_lead_retireddep5": "m_c zosta{VERB\/m_c\/ł\/ła\/ło\/li\/ły} powołan{VERB\/m_c\/y\/a\/e\/i\/e} jako nowy zastępca. Choć jest niepewn{ADJ\/m_c\/y\/a\/e\/i\/e}, stara się nie ukazywać zdenerwowania. Cieszy się z okazji by służyć Klanu.",
+        "ceremony_deputy_unsuitable": "Nie ma kotów nadających się na role zastępcy, ale ktoś musi przejąć odpowiedzialność. m_c jest powołan{VERB\/m_c\/y\/a\/e\/i\/e} jako nowy zastępca.",
+        "ceremony_deputy_none": "Nie ma kotów nadających się na role zastępcy.",
+        "adoption_kittens_single": {
+            "one": "%{names} znaleźli %{insert} i zaadoptowali go.",
+            "many": "%{names} znaleźli %{insert} i zaadoptowali je."
+        },
+        "adoption_kittens_pair": {
+            "one": "%{names} found a %{insert} and decide to adopt it.",
+            "many": "%{names} found a %{insert} and decide to adopt them."
+        },
+        "event_mediator_app": "m_c zdecydowa{VERB\/m_c\/ł\/ła\/ło\/li\/ły} się użyć swoich umiejętności do rozwiązywania kłótni Klanu. Odbywa się ceremonia, oznaczając {PRONOUN\/m_c\/accusative} mediatorem.",
+        "herbs_found": {
+            "zero": "med_name nie znal{VERB\/med_name\/azł\/azła\/azło\/eźli\/azły} żadnych ziół.",
+            "many": "med_name zebra{VERB\/med_name\/ł\/ła\/ło\/li\/ły} %{insert} tego księżyca."
+        },
+        "prey_catch_count": {
+            "one": "Klan zebrał %{count} porcję zwierzyny tego księżyca.",
+            "many": "Klan zebrał %{count} porcji zwierzyny tego księżyca."
+        },
+        "focus_prey": {
+            "zero": "Mimo skupienia Klanu, nie zebrano żadnej dodatkowej zwierzyny.",
+            "one": "Ze skupieniem Klanu, zebrano %{count} dodatkową porcję zwierzyny.",
+            "many": "Ze skupieniem Klanu, zebrano dodatkowe %{count} porcji zwierzyny."
+        },
+        "focus_herbs": {
+            "zero": "Mimo skupienia Klanu, nie zebrano żadnych dodatkowych ziół.",
+            "one": "Ze skupieniem Klanu, zebrano %{herbs}.",
+            "many": "Ze skupieniem Klanu, zebrano %{herbs}."
+        },
+        "focus_raid_prey": {
+            "one": "Ze skupieniem Klanu, zdobyto %{amount} porcję zwierzyny.",
+            "many": "Ze skupieniem Klanu, zdobyto %{amount} porcji zwierzyny."
+        },
+        "focus_injury_hoarding": {
+            "zero": "Nikt z Klanu nie dostał %{condition} przez gromadzenie.",
+            "one": "Kot dostał %{condition} przez gromadzenie zwierzyny i ziół.",
+            "many": "Kilka kotów dostało %{condition} przez gromadzenie zwierzyny i ziół."
+        },
+        "focus_injury_raiding": {
+            "zero": "Nikt z Klanu nie dostał %{condition} podczas najazdów.",
+            "one": "Kot dostał %{condition} podczas najazdów na inne Klany.",
+            "many": "Kilka kotów dostało %{condition} podczas najazdów na inne Klany."
+        },
+        "event_lost1": "Po długiej wędrówce m_c w końcu powróci{VERB\/m_c\/ł\/ła\/ło\/li\/ły} do c_n",
+        "event_lost2": "Znaleziono m_c na granicy, zmęczon{VERB\/m_c\/ego\/ą\/e\/ych\/e}, ale szczęśliw{VERB\/m_c\/ego\/ą\/e\/ych\/e} widząc znane {PRONOUN\/m_c\/dative} twarze.",
+        "event_lost3": "m_c paradnie wesz{VERB\/m_c\/ł\/ła\/ło\/li\/ły} do obozu, do szoku reszty Klanu. Wreszcie w domu!",
+        "event_lost4": "Spotka{VERB\/m_c\/ł\/ła\/ło\/li\/ły} wiele przyjaciół na {PRONOUN\/m_c\/genitive} eskapadzie, ale miejsce m_c jest w c_n. Po łzawym pożegnaniu w końcu wraca do domu.",
+        "event_lost_kits": {
+            "one": " Przyni{VERB\/m_c\/ósł\/osła\/osło\/eśli\/osły} ze sobą kociaka.",
+            "many": " Przyni{VERB\/m_c\/ósł\/osła\/osło\/eśli\/osły} ze sobą kociaki."
+        },
+        "event_returning_child_of_lost": "m_c pod{VERB\/m_c\/szedł\/eszła\/eszło\/eszli\/eszły} do Klanu z prośbą przyjęcia, mówiąc, że jest dzieckiem %{parent_name}.",
+        "kittencough_spread": {
+            "one": "Kocięcy kaszel rozpostrzenia się w żłobku. %{kits} zachorował.",
+            "many": "Kocięcy kaszel rozpostrzenia się w żłobku. %{kits} zachorowali."
+        },
+        "flea_spread": {
+            "one": "Pchły skaczą z kota do kota i dopadły %{cats}.",
+            "two": "Pchły skaczą z kota do kota i dopadły %{cats}.",
+            "many": "Pchły skaczą z kota do kota i dopadły %{cats}."
+        },
+        "illness_spread": "%{illness} rozpostrzenia się w obozie. %{cats} zachorowali.",
+        "scar_event0": "Uraz m_c zagoił się, ale jego świadectwo już na zawsze zostanie na {PRONOUN\/m_c\/genitive} skórze.",
+        "scar_event1": "m_c wyzdrowi{VERB\/m_c\/ał\/ała\/ało\/eli\/ały}, ale uraz na zawsze naznaczył {PRONOUN\/m_c\/accusative} blizną.",
+        "scar_event2": "Uraz m_c zagoił się, ale zostawił bliznę.",
+        "move_on_dead_mate": "m_c zawsze będzie kocha{VERB\/m_c\/ł\/ła\/ło\/li\/ły} r_c, ale czas iść w przód.",
+        "expired_prey": {
+            "one": "Jedna porcja zwierzyny zepsuła się i była usunięta ze Stosu Zdobyczy.",
+            "many": "%{count} porcji zwierzyny zepsuło się i było usunięte ze Stosu Zdobyczy."
+        },
+        "consumed_prey": {
+            "one": "Zużyto jedną porcje zwierzyny.",
+            "many": "Zużyto %{count} porcji zwierzyny."
+        }
+    }
+}

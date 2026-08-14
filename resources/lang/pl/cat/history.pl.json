@@ -1,0 +1,54 @@
+{
+    "en": {
+        "training_kit": "Ten kot nie zaczął treningu.",
+        "training_app": "Ten kot nie skończył treningu.",
+        "training_mentors": {
+            "zero": "Ten kot nie miał mentora, albo {PRONOUN\/m_c\/genitive} mentor jest nieznany.",
+            "one": "By{VERB\/m_c\/ł\/ła\/ło\/li\/ły} trenowan{ADJ\/m_c\/y\/a\/e\/i\/e} przez %{mentors}.",
+            "many": "By{VERB\/m_c\/ł\/ła\/ło\/li\/ły} trenowan{ADJ\/m_c\/y\/a\/e\/i\/e} przez %{mentors}.."
+        },
+        "training_mentor_trait_influence": "%{mentor} influenced {PRONOUN/m_c/object} to be more likely to %{influence}.",
+        "training_mentor_skill_influence": "%{mentor} helped {PRONOUN/m_c/object} become better at %{influence}.",
+        "graduation_honor": "When {PRONOUN/m_c/subject} graduated, {PRONOUN/m_c/subject} {VERB/m_c/were/was} honored for {PRONOUN/m_c/poss} %{honor}.",
+        "graduation_early": "{PRONOUN/m_c/poss/CAP} training went so well that {PRONOUN/m_c/subject} graduated early at %{age} moons old.",
+        "graduation_normal": "{PRONOUN/m_c/subject/CAP} graduated at %{age} moons old.",
+        "graduation_late": "{PRONOUN/m_c/subject/CAP} graduated late at %{age} moons old.",
+        "mentored": "{PRONOUN/m_c/subject/CAP} by{VERB\/m_c\/ł\/ła\/ło\/li\/ły} mentorem %{apprentices}.",
+        "comment": "Leader live strings for history text or text where m_c is included in the area its being called to",
+        "leader_death_all": "straci{VERB\/m_c\/ł\/ła\/ło\/li\/ły} wszystkie życia",
+        "leader_death_cardinal": {
+            "one": "%{cardinal} życie:",
+            "many": "%{cardinal} życia:"
+        },
+        "leader_death_many_lives": "Od %{first_cardinal} do %{last_cardinal} żyć:",
+        "leader_lost_lives": {
+            "one": "straci{VERB\/m_c\/ł\/ła\/ło\/li\/ły} jedno życie.",
+            "many": "straci{VERB\/m_c\/ł\/ła\/ło\/li\/ły} %{count} żyć."
+        },
+
+        "comment_two": "Leader live strings for text where m_c is not included where its being called to, ie patrol outcome text",
+        "n_leader_death_all": "m_c straci{VERB\/m_c\/ł\/ła\/ło\/li\/ły} wszystkie życia",
+        "n_leader_lost_lives": {
+            "one": "m_c straci{VERB\/m_c\/ł\/ła\/ło\/li\/ły} życie.",
+            "many": "m_c straci{VERB\/m_c\/ł\/ła\/ło\/li\/ły} %{count} żyć."
+        },
+        
+        "regular_death": "%{cats} died.",
+        "death_cause": "%{death} when {PRONOUN/m_c/subject} %{text}",
+        "murdered": "%{name} murdered %{victims}.",
+        "murder_revealed_to_clan": "The Clan knows.",
+        "murder_not_revealed_to_clan": "The Clan is unaware.",
+        "murder_revealed_to_individual": "%{name} knows.",
+        "leader_lives_left_df": {
+            "zero": "The leader has no lives left and has travelled to the Dark Forest.",
+            "one": "The leader has one life left.",
+            "many": "The leader has %{count} lives left."
+        },
+        "leader_lives_left_sc": {
+            "zero": "The leader has no lives left and has travelled to StarClan.",
+            "one": "The leader has one life left.",
+            "many": "The leader has %{count} lives left."
+        },
+        "scar_from_injury": "m_c was scarred from an injury (%{injury_name})."
+    }
+}

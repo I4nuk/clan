@@ -1,0 +1,26 @@
+{
+    "pl": {
+        "YELLOW": "żółte",
+        "AMBER": "bursztynowe",
+        "HAZEL": "zielono-brązowe",
+        "PALEGREEN": "jasnozielone",
+        "GREEN": "zielone",
+        "BLUE": "niebieskie",
+        "DARKBLUE": "granatowe",
+        "GREY": "szare",
+        "CYAN": "turkusowe",
+        "EMERALD": "morskie",
+        "PALEBLUE": "jasnoniebieskie",
+        "PALEYELLOW": "jasnożółte",
+        "GOLD": "złote",
+        "HEATHERBLUE": "fioletowe",
+        "COPPER": "miedziane",
+        "SAGE": "oliwkowe",
+        "COBALT": "ciemnoniebieskie",
+        "SUNLITICE": "żółto-niebieskie",
+        "GREENYELLOW": "żółtozielone",
+        "BRONZE": "piwne",
+        "SILVER": "srebrne",
+        "ORANGE": "pomarańczowe"
+    }
+}

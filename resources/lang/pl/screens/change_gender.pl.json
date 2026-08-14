@@ -1,0 +1,19 @@
+{
+    "pl": {
+        "heading": "Zmień Płeć %{name}",
+        "description": "<br>Możesz to zmienić na co chcesz! Tożsamość kota nie ma wpływu na grę.",
+        "add_pronouns": "Dodaj Zaimki",
+        "current_pronouns": "Bieżące Zaimki",
+        "saved_pronouns": "Zapisane Zaimki",
+        "demo": "{PRONOUN\/m_c\/nominative\/CAP} jest {ADJ\/m_c\/kocurem\/kotką\/kotem}.<br>To legowisko jest {PRONOUN\/m_c\/genitive}.<br>Kociaki zrobiły {PRONOUN\/m_c\/dative} psikusa.<br>Inni uważają {PRONOUN\/m_c\/accusative} za {ADJ\/m_c\/dobrego\/dobrą\/dobre} {ADJ\/m_c\/przyjaciela\/przyjaciółkę\/przyjacioła}.<br>Pies rzucił {PRONOUN\/m_c\/instrumental} o drzewo.<br>Przywódca myśli o {PRONOUN\/m_c\/locative}.",
+        "identity_changed_confirmation": "Zmieniono płeć!",
+        "conju0": "koniugacja - męski",
+        "conju1": "koniugacja - żeński",
+        "conju2": "koniugacja - neutralny",
+        "conju3": "koniugacja - męskoosobowy",
+        "conju4": "koniugacja - niemęskoosobowy",
+        "gender0": "rodzaj męski",
+        "gender1": "rodzaj żeński",
+        "gender2": "rodzaj neutralny"
+    }
+}
